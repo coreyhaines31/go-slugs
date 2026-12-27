@@ -1,0 +1,5 @@
+/slug
+/cmd/slug/slug
+*.exe
+*.test
+*.out
